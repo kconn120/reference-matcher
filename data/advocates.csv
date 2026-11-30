@@ -1,0 +1,21 @@
+advocate_id,name,title,company,industry,employee_band,region,products,use_cases,formats,quarterly_ask_limit,asks_this_quarter,last_ask_date,health,open_escalation
+A001,Priya Raman,VP of Operations,Northwind Health Partners,healthcare,1001-5000,east,core;analytics,migration;reporting,call;email;quote,2,0,2026-08-14,green,no
+A002,Marcus Bell,Director of IT,Cobalt Freight,logistics,201-1000,central,core;integrations,security review;migration,call;email,3,1,2026-11-20,green,no
+A003,Elena Fischer,Head of Finance,Lumen Credit Union,financial services,201-1000,east,core;analytics,reporting;roi,call;quote;video,2,2,2026-11-02,green,no
+A004,Jordan Kim,COO,Brightwell Clinics,healthcare,201-1000,west,core,adoption;migration,call;site_visit,1,0,2026-06-30,green,no
+A005,Tasha Moreno,Program Director,Harbor Lane Food Collective,nonprofit,51-200,east,core;forms,adoption;reporting,call;email;video;quote,4,1,2026-10-05,green,no
+A006,Sam Adeyemi,CTO,Fernhill Software,technology,51-200,west,core;integrations;api,security review;integrations,call;email,2,0,2026-09-12,yellow,no
+A007,Grace Liu,VP Customer Success,Atlas Insurance Group,financial services,5000+,east,core;analytics;integrations,security review;migration,call,1,0,2026-07-22,green,no
+A008,Noah Patel,IT Manager,Redstone Manufacturing,manufacturing,1001-5000,central,core;integrations,migration;integrations,call;email;site_visit,2,1,2026-10-30,green,no
+A009,Olivia Grant,Executive Director,Willow Youth Alliance,nonprofit,1-50,central,core;forms,adoption;roi,call;quote,3,0,2026-05-18,green,no
+A010,Diego Santos,Director of Analytics,Meridian Retail,retail,1001-5000,west,analytics,reporting;roi,call;email;video,2,0,2026-09-01,green,yes
+A011,Hannah Brooks,Operations Manager,Cedar Point Logistics,logistics,51-200,east,core,adoption;reporting,call;email,2,0,2026-08-08,green,no
+A012,Ravi Shah,CISO,Granite Bank,financial services,1001-5000,east,core;integrations,security review,call,1,1,2026-10-15,green,no
+A013,Mei Tanaka,Director of Member Services,Riverbend Credit Union,financial services,51-200,west,core;forms,adoption;migration,call;email;quote,3,0,2026-09-25,green,no
+A014,Chris Doyle,VP Engineering,Pinecrest Health Tech,healthcare,201-1000,central,core;api;integrations,integrations;security review,call;email,2,0,2026-11-18,green,no
+A015,Amara Nwosu,Chief of Staff,Open Fields Foundation,nonprofit,201-1000,east,core;analytics;forms,reporting;roi;adoption,call;video;quote,2,0,2026-07-10,green,no
+A016,Luis Herrera,Plant Director,Ironbridge Components,manufacturing,201-1000,central,core,adoption,call;site_visit,1,0,2026-04-02,red,no
+A017,Beth Collins,Director of Finance,Summit Academies,education,1001-5000,east,core;analytics,reporting;migration,call;email,2,0,2026-10-01,green,no
+A018,Kwame Mensah,Head of RevOps,Tidewater SaaS,technology,201-1000,east,core;integrations;analytics,integrations;reporting;roi,call;email;quote,3,1,2026-11-10,green,no
+A019,Sofia Rossi,Director of Patient Access,Lakeside Medical Group,healthcare,5000+,east,core;forms;analytics,migration;adoption;reporting,call;video,2,1,2026-09-28,green,no
+A020,Ian McAllister,Operations Lead,Bluebird Delivery,logistics,1-50,west,core;forms,adoption,email;quote,2,0,2026-08-20,yellow,no

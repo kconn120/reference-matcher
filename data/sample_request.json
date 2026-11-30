@@ -1,0 +1,12 @@
+{
+  "requested_by": "Alex (Account Executive)",
+  "prospect": "Example Health System",
+  "industry": "healthcare",
+  "employee_band": "1001-5000",
+  "region": "east",
+  "products": ["core", "analytics"],
+  "concern": "migration",
+  "format": "call",
+  "deal_stage": "evaluation",
+  "deal_amount": 120000
+}
